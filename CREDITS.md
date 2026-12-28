@@ -11,6 +11,8 @@ Dvor Kombat uses Unreal® Engine. Unreal® is a trademark or registered trademar
 - «Police Dog», автор Chenchanchong, [Sketchfab](https://sketchfab.com/3d-models/police-dog-414a3970c7674bc0bedbab32350f56b6), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Убраны шлейка и карточки шерсти, свои движения.
 - «Bicolor Cat», автор kenchoo, [Sketchfab](https://sketchfab.com/3d-models/bicolor-cat-e623a618ca344a8393d7ba4d63ec23cf), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). По модели [«Fripouille»](https://sketchfab.com/3d-models/3d-modelling-my-cat-fripouille-0ab14bf98e754f8d90fe1bf1c84ca66c), автор guillaume.bolis, CC BY 4.0. Добавлены кости ушей, свои движения.
 
+- «Opel Astra G», автор SomeKevin, [Sketchfab](https://sketchfab.com/3d-models/opel-astra-g-f3eed38d0b2143889cbc465769e146cc), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Без эмблем, свой номер, вмятины, бьющиеся стёкла и зеркало.
+
 ## Соседи во дворе
 
 Microsoft Rocketbox Avatar Library, Copyright (c) Microsoft Corporation, лицензия MIT:
